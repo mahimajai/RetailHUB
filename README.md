@@ -108,7 +108,7 @@ pnpm test
 
 Format code:
 
-pnpm format.fix
+pnpm format:fix
 
 Deployment
 
@@ -122,17 +122,10 @@ Start the production server:
 pnpm start
 
 
-Works on Vercel, Netlify, or any Node hosting platform.
+Default Admin Credentials:
+Admin Login:
+Email: admin@example.com
+Password: Admin@123
 
- Why retailHUB Exists
 
-Most developers waste time setting up the same environment — configuring build tools, TypeScript, API routes, styling, etc.
-retailHUB saves that time by giving you a clean, ready-to-use structure for building scalable retail or demo web apps instantly.
-
-Tips and Suggestions
-
-Add a LICENSE file (MIT is recommended).
-
-Add a CONTRIBUTING.md for open-source collaboration.
-
-Optional: setup GitHub Actions to run tests and type checks automatically
+ 
